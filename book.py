@@ -10,7 +10,7 @@ def add_book(books):
             books[book_id] = {
             "title" : title,
             "author" : author,
-            "Status" : "available"
+            "available" : True
 
 
             }
@@ -41,35 +41,35 @@ books={
     "101": {
     "title": "Python",
     "author": "John",
-    "status": "Available"
+    "available": True
     },
     "102": {
     "title": "Java",
     "author": "David",
-    "status": "Available"
+    "available": True
     },
 
     "103": {
         "title": "DAA",
         "author": "John",
-        "status": "Available"
+        "available": True
     },
 
     "104": {
         "title": "Multimedia",
         "author": "David",
-        "status": "Available"
+        "available": True
     },
 
     "105": {
             "title": "crypto",
             "author": "John",
-            "status": "Available"
+            "available": True
         },
      "106": {
             "title": "Web tech",
             "author": "David",
-            "status": "Available"
+            "available": True
         }
 
 }

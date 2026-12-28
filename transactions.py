@@ -1,13 +1,15 @@
 def issue_book(books, issued_books):
     print("Welcome to Book Issue Section ")
     # Get information from user
-    book_id = str(input("Enter Book ID"))
-    student_id = str(input("Enter Student ID:"))
+    book_id = str(input("Enter Book ID: "))
+    student_id = str(input("Enter Student ID:  "))
     # Check if book exists
     if book_id not in books:
         print("Book not found!")
         return
+     
       # Check if book is available
+    
     if not books[book_id]["available"]:
         print("Book is not available for issue!")
         return
@@ -20,8 +22,8 @@ def issue_book(books, issued_books):
 def return_book(books, issued_books):
     print("welcome to Book Return Section")
 
-    book_id = str(input("Enter Book ID:"))
-    student_id = str(input("Enter Student ID:"))
+    book_id = str(input("Enter Book ID: "))
+    # student_id = str(input("Enter Student ID:  "))
     if book_id not in books:
         print("Book not found!")
         return
